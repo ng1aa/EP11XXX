@@ -25,7 +25,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "EP11xxx"
+rootProject.name = "EP11XXX"
 
 include(":RunTime")
 include(":BuildTime")
